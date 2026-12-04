@@ -1191,7 +1191,6 @@ class Component extends DCLogic {
     ];
     const caps = ['Meet Emily, a solo mom due in April, and her people', 'Draft day: Jess drafts Emily\'s village', 'What Mary sees: big text, no app, no password', 'Who sees what: what stays private, and what you share',  'Your family\'s world, built from your answers', 'Families like yours: what Dry Run learns over time', 'Home: games made for your family', 'A scenario, played from your side', 'Dry Run finds a gap', 'Talking through a gap, gently', 'Nobody told me: a 20-second learning moment after every game', 'Night Shift: cover the night together', 'Curveball: Jess\'s car breaks down', 'Swap seats: Grandma plays a night as the new parent', 'Future you might disagree: planning for changing your mind', 'Where we\'ve landed, for now: who\'s around, and the backups', 'Day 4: switching to the backup, no reasons needed', 'Pause: when things don\'t go to plan'];
     const n = caps.length, cur = this.state.slide;
-    const rt = [['Leave matched the policy', 4.2], ['Partners took their full leave', 3.1], ['The return-to-work plan held', 3.6], ['Manager support', 4.0]];
     return {
       caption: caps[cur],
       counter: (cur + 1) + ' of ' + n,
@@ -1199,7 +1198,6 @@ class Component extends DCLogic {
       prev: () => this.setState({ slide: (cur - 1 + n) % n }),
       next: () => this.setState({ slide: (cur + 1) % n }),
       stages: stages,
-      ratings: rt.map((r) => ({ label: r[0], score: r[1].toFixed(1), bar: 'height:12px;border-radius:6px;background:#2F5D46;width:' + (r[1] / 5 * 100) + '%' })),
       px: this.buildScene(),
       open: !this.state.done, done: this.state.done,
       join: (e) => { if (e && e.preventDefault) e.preventDefault(); this.setState({ done: true }); },
