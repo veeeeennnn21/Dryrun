@@ -56,6 +56,8 @@ button,input,select{font-family:inherit}
 
 /* Talk */
 
+/* NobodyToldMe */
+
 /* NightShift */
 @keyframes NightShift-pulse{0%,100%{opacity:1}50%{opacity:.45}}
 @keyframes NightShift-tw{0%{opacity:.25}100%{opacity:.9}}
@@ -74,9 +76,6 @@ button,input,select{font-family:inherit}
 
 /* Plan */
 
-/* LevelUp */
-@keyframes LevelUp-fall{0%{transform:translateY(-6px) rotate(0deg)}100%{transform:translateY(6px) rotate(25deg)}}
-.LevelUp-cf{animation:LevelUp-fall 1.8s ease-in-out infinite alternate}
 /* Change */
 
 /* Pause */
@@ -131,12 +130,12 @@ button,input,select{font-family:inherit}
               <div style="width: 272px; height: 588px; flex-shrink: 0; overflow: hidden"><div style="width: 390px; height: 844px; transform: scale(0.6974); transform-origin: top left"><dc-import name="Scenario" hint-size="390px,844px"></dc-import></div></div>
               <div style="width: 272px; height: 588px; flex-shrink: 0; overflow: hidden"><div style="width: 390px; height: 844px; transform: scale(0.6974); transform-origin: top left"><dc-import name="Mismatch" hint-size="390px,844px"></dc-import></div></div>
               <div style="width: 272px; height: 588px; flex-shrink: 0; overflow: hidden"><div style="width: 390px; height: 844px; transform: scale(0.6974); transform-origin: top left"><dc-import name="Talk" hint-size="390px,844px"></dc-import></div></div>
+              <div style="width: 272px; height: 588px; flex-shrink: 0; overflow: hidden"><div style="width: 390px; height: 844px; transform: scale(0.6974); transform-origin: top left"><dc-import name="NobodyToldMe" hint-size="390px,844px"></dc-import></div></div>
               <div style="width: 272px; height: 588px; flex-shrink: 0; overflow: hidden"><div style="width: 390px; height: 844px; transform: scale(0.6974); transform-origin: top left"><dc-import name="NightShift" hint-size="390px,844px"></dc-import></div></div>
               <div style="width: 272px; height: 588px; flex-shrink: 0; overflow: hidden"><div style="width: 390px; height: 844px; transform: scale(0.6974); transform-origin: top left"><dc-import name="Curveball" hint-size="390px,844px"></dc-import></div></div>
               <div style="width: 272px; height: 588px; flex-shrink: 0; overflow: hidden"><div style="width: 390px; height: 844px; transform: scale(0.6974); transform-origin: top left"><dc-import name="Swap" hint-size="390px,844px"></dc-import></div></div>
               <div style="width: 272px; height: 588px; flex-shrink: 0; overflow: hidden"><div style="width: 390px; height: 844px; transform: scale(0.6974); transform-origin: top left"><dc-import name="Future" hint-size="390px,844px"></dc-import></div></div>
               <div style="width: 272px; height: 588px; flex-shrink: 0; overflow: hidden"><div style="width: 390px; height: 844px; transform: scale(0.6974); transform-origin: top left"><dc-import name="Plan" hint-size="390px,844px"></dc-import></div></div>
-              <div style="width: 272px; height: 588px; flex-shrink: 0; overflow: hidden"><div style="width: 390px; height: 844px; transform: scale(0.6974); transform-origin: top left"><dc-import name="LevelUp" hint-size="390px,844px"></dc-import></div></div>
               <div style="width: 272px; height: 588px; flex-shrink: 0; overflow: hidden"><div style="width: 390px; height: 844px; transform: scale(0.6974); transform-origin: top left"><dc-import name="Change" hint-size="390px,844px"></dc-import></div></div>
               <div style="width: 272px; height: 588px; flex-shrink: 0; overflow: hidden"><div style="width: 390px; height: 844px; transform: scale(0.6974); transform-origin: top left"><dc-import name="Pause" hint-size="390px,844px"></dc-import></div></div>
             </div>
@@ -257,6 +256,7 @@ button,input,select{font-family:inherit}
             <li>Chapters set by your own dates, each one opening a few weeks before that change</li>
             <li>A family streak: it only grows when everyone plays</li>
             <li>Nudges with a sense of humor, sent at times that suit you</li>
+            <li>A "Nobody told me" card after every game, so everyone learns what's coming</li>
             <li>Badges for the things that matter, like "Agreed the night shifts"</li>
             <li>Every game is marked as practice. Your real plan only changes when you agree it</li>
           </ul>
@@ -770,6 +770,52 @@ button,input,select{font-family:inherit}
 
   <a href="#inside" style="margin-top: auto; height: 56px; border-radius: 28px; background: #191C24; color: #FFFFFF; font-size: 17px; font-weight: 600; display: flex; align-items: center; justify-content: center; text-decoration: none; box-shadow: 0 10px 30px rgba(25,28,36,0.15)">We're ready to play it together</a>
 </div></template>
+<template id="t-NobodyToldMe"><div style="width: 390px; height: 844px; box-sizing: border-box; background: #F3F2EE; font-family: 'Instrument Sans', sans-serif; color: #191C24; padding: 56px 20px 28px; display: flex; flex-direction: column; gap: 12px">
+  <div style="display: flex; align-items: center; gap: 10px">
+    <span style="width: 32px; height: 32px; border-radius: 50%; background: #2F5D46; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>
+    <div style="line-height: 1.25"><div style="font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: #1F4231">GAME COMPLETE</div><div style="font-size: 15px; font-weight: 600">Who makes the tea?</div></div>
+  </div>
+
+  <div style="background: #DCD3F4; border-radius: 24px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
+    <div style="font-size: 12px; font-weight: 700; letter-spacing: 0.08em; color: #3A2F80">NOBODY TOLD ME…</div>
+    <div style="font-family: 'Playfair Display', serif; font-size: 27px; font-weight: 700; line-height: 1.12; letter-spacing: -0.01em">Visitors often expect to be looked after.</div>
+    <div style="font-size: 15px; line-height: 1.5">In the first weeks, lots of new parents end up hosting. Many families set simple house rules: bring food, keep it short, help with one thing.</div>
+    <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 2px">
+      <div style="display: flex; align-items: center; gap: 8px">
+        <div style="display: flex">
+          <span style="width: 26px; height: 26px; border-radius: 50%; background: #F7D3C3; box-shadow: 0 0 0 2px #DCD3F4; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700">E</span>
+          <span style="width: 26px; height: 26px; border-radius: 50%; background: #BFE3CC; box-shadow: 0 0 0 2px #DCD3F4; margin-left: -7px; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700">J</span>
+          <span style="width: 26px; height: 26px; border-radius: 50%; background: #C8E2EE; box-shadow: 0 0 0 2px #DCD3F4; margin-left: -7px; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700">M</span>
+          <span style="width: 26px; height: 26px; border-radius: 50%; background: #FFFFFF; box-shadow: 0 0 0 2px #DCD3F4; margin-left: -7px; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700">L</span>
+        </div>
+        <span style="font-size: 12px; font-weight: 600; color: #3A3F4B">Everyone who played sees this</span>
+      </div>
+      <span style="font-size: 11px; font-weight: 600; color: #3A3F4B">Reviewed by a person</span>
+    </div>
+  </div>
+
+  <div style="background: #FFFFFF; border-radius: 22px; padding: 14px 16px; box-shadow: 0 1px 2px rgba(25,28,36,0.04), 0 10px 30px rgba(25,28,36,0.07); display: flex; flex-direction: column; gap: 8px">
+    <div style="font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: #5A5F6B">FROM YOUR OWN VILLAGE</div>
+    <div style="display: flex; gap: 12px; align-items: flex-start">
+      <span style="width: 36px; height: 36px; border-radius: 50%; background: #F3F2EE; display: flex; align-items: center; justify-content: center; font-weight: 700; flex-shrink: 0">L</span>
+      <div>
+        <div style="font-size: 15px; line-height: 1.45">"I wish someone had told me it's fine to ask visitors to go home. Nobody minds as much as you think."</div>
+        <div style="font-size: 12px; color: #5A5F6B; margin-top: 4px">Grandma Lou · shared with Emily's okay</div>
+      </div>
+    </div>
+  </div>
+
+  <a href="#inside" style="display: flex; align-items: center; gap: 12px; background: #FFFFFF; border-radius: 18px; padding: 12px 14px; text-decoration: none; color: #191C24; box-shadow: 0 1px 2px rgba(25,28,36,0.04)">
+    <span style="width: 36px; height: 36px; border-radius: 10px; background: #FFE9B8; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#191C24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span>
+    <div style="flex: 1; line-height: 1.3"><div style="font-size: 15px; font-weight: 700">Things nobody told us</div><div style="font-size: 13px; color: #5A5F6B">7 saved by your family</div></div>
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#191C24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+  </a>
+
+  <div style="margin-top: auto; display: flex; flex-direction: column; gap: 10px">
+    <button type="button" style="height: 56px; border: none; border-radius: 28px; background: #191C24; color: #FFFFFF; font-size: 17px; font-weight: 600; cursor: pointer">Save to our collection</button>
+    <button type="button" style="height: 50px; border: none; border-radius: 25px; background: #FFFFFF; color: #191C24; font-size: 16px; font-weight: 600; cursor: pointer">Share to the group chat</button>
+  </div>
+</div></template>
 <template id="t-NightShift"><div style="width: 390px; height: 844px; box-sizing: border-box; background: #191C24; font-family: 'Instrument Sans', sans-serif; color: #ECEAE4; padding: 56px 20px 28px; display: flex; flex-direction: column; gap: 12px; position: relative; overflow: hidden">
   <sc-for list="{{stars}}" as="st" hint-placeholder-count="10">
     <span class="tw" style="{{st}}"></span>
@@ -943,71 +989,6 @@ button,input,select{font-family:inherit}
   </div>
 
   <a href="#inside" style="margin-top: auto; height: 58px; border-radius: 28px; background: #191C24; box-shadow: 0 1px 2px rgba(25,28,36,0.04), 0 10px 30px rgba(25,28,36,0.10); color: #FFFFFF; font-size: 17px; font-weight: 700; display: flex; align-items: center; justify-content: center; text-decoration: none">Share with my people</a>
-</div></template>
-<template id="t-LevelUp"><div style="width: 390px; height: 844px; box-sizing: border-box; background: linear-gradient(160deg, #F7D3C3 0%, #DCD3F4 55%, #C8E2EE 100%); font-family: 'Instrument Sans', sans-serif; color: #191C24; padding: 48px 14px 20px; position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 12px">
-  <sc-for list="{{outer}}" as="c" hint-placeholder-count="14">
-    <span class="cf" aria-hidden="true" style="{{c}}"></span>
-  </sc-for>
-
-  <div style="position: relative; font-size: 20px; font-weight: 700; padding: 0 6px">Congrats on the chapter!</div>
-
-  <div style="position: relative; background: #FFFFFF; border-radius: 24px; overflow: hidden; box-shadow: 0 20px 40px rgba(25,28,36,0.18); display: flex; flex-direction: column">
-    <div style="background: #191C24; color: #FFFFFF; padding: 16px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px">
-      <div style="display: flex; align-items: center; gap: 8px">
-        <svg width="34" height="24" viewBox="0 0 38 26" aria-hidden="true" style="display: block"><rect x="2" y="6" width="34" height="18" rx="9" fill="none" stroke="#FFFFFF" stroke-width="3.5"/><circle cx="26" cy="6" r="4.5" fill="#8C80E0" stroke="#191C24" stroke-width="1.5"/></svg>
-        <span style="font-family: Poppins, sans-serif; font-weight: 700; font-size: 20px; letter-spacing: -0.035em">dry run</span>
-      </div>
-      <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.08em; color: #C9C1FF">CHAPTER 2 · WRAPPED</span>
-    </div>
-
-    <div aria-hidden="true" style="position: relative; height: 34px">
-      <sc-for list="{{inner}}" as="c" hint-placeholder-count="18">
-        <span class="cf" style="{{c}}"></span>
-      </sc-for>
-    </div>
-
-    <div style="padding: 0 20px 20px; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center">
-      <div>
-        <div style="font-family: 'Playfair Display', serif; font-size: 30px; font-weight: 700; line-height: 1.1; letter-spacing: -0.01em">What a chapter!</div>
-        <div style="font-size: 16px; line-height: 1.45; color: #3A3F4B; margin-top: 6px">You played through the first two weeks home, together.</div>
-      </div>
-
-      <div style="width: 100%; border: 1px solid #ECEAE4; border-radius: 16px; overflow: hidden; text-align: left">
-        <div style="background: #F3F2EE; padding: 9px 14px; font-size: 13px; color: #3A3F4B">Emily's village vs. the first two weeks</div>
-        <div style="display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-bottom: 1px solid #ECEAE4">
-          <div style="display: flex; flex-shrink: 0">
-            <span style="width: 28px; height: 28px; border-radius: 50%; background: #F7D3C3; box-shadow: 0 0 0 2px #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700">E</span>
-            <span style="width: 28px; height: 28px; border-radius: 50%; background: #BFE3CC; box-shadow: 0 0 0 2px #FFFFFF; margin-left: -8px; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700">J</span>
-            <span style="width: 28px; height: 28px; border-radius: 50%; background: #C8E2EE; box-shadow: 0 0 0 2px #FFFFFF; margin-left: -8px; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700">M</span>
-          </div>
-          <div style="flex: 1; min-width: 0"><div style="font-size: 17px; font-weight: 700">Emily's village</div><div style="font-size: 13px; color: #5A5F6B">gaps closed</div></div>
-          <div style="font-size: 30px; font-weight: 700; letter-spacing: -0.02em">3</div>
-        </div>
-        <div style="display: flex; align-items: center; gap: 12px; padding: 12px 14px">
-          <span style="width: 40px; height: 28px; flex-shrink: 0; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5A5F6B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg></span>
-          <div style="flex: 1; min-width: 0"><div style="font-size: 17px; font-weight: 600; color: #5A5F6B">The curveballs</div><div style="font-size: 13px; color: #5A5F6B">that got through</div></div>
-          <div style="font-size: 30px; font-weight: 700; letter-spacing: -0.02em; color: #5A5F6B">0</div>
-        </div>
-      </div>
-
-      <div style="width: 100%; display: flex; align-items: center; gap: 10px; background: #F3F2EE; border-radius: 14px; padding: 10px 12px; text-align: left">
-        <span style="width: 32px; height: 32px; flex-shrink: 0; border-radius: 50%; background: #C8E2EE; display: flex; align-items: center; justify-content: center; font-weight: 700">M</span>
-        <div style="font-size: 14px; line-height: 1.35"><span style="font-weight: 700">Village MVP:</span> Mary took 6 mornings</div>
-      </div>
-
-      <a href="#inside" style="width: 100%; box-sizing: border-box; height: 50px; border-radius: 25px; background: #191C24; color: #FFFFFF; font-size: 16px; font-weight: 700; display: flex; align-items: center; justify-content: center; text-decoration: none">Share with the group chat</a>
-    </div>
-
-    <div style="display: grid; grid-template-columns: 1fr auto 1fr; border-top: 1px solid #ECEAE4">
-      <div style="padding: 16px 8px; text-align: center"><div style="font-size: 12px; font-weight: 600; letter-spacing: 0.04em; color: #5A5F6B">PLAYED</div><div style="font-size: 24px; font-weight: 700; margin-top: 2px">4 of 4</div></div>
-      <div style="padding: 10px 18px; border-left: 1px solid #ECEAE4; border-right: 1px solid #ECEAE4; display: flex; align-items: center; justify-content: center">
-        <svg width="46" height="56" viewBox="0 0 46 56" role="img" aria-label="Chapter 2 trophy"><path d="M11 4h24v14c0 7-5 13-12 13S11 25 11 18V4z" fill="#F2B84B"/><path d="M11 8H4v4c0 5 4 9 8 9M35 8h7v4c0 5-4 9-8 9" fill="none" stroke="#F2B84B" stroke-width="3"/><rect x="20" y="30" width="6" height="8" fill="#D99A2B"/><rect x="10" y="38" width="26" height="16" rx="2" fill="#F2B84B"/><text x="23" y="50" text-anchor="middle" font-family="Instrument Sans, sans-serif" font-size="10" font-weight="700" fill="#191C24">CH 2</text></svg>
-      </div>
-      <div style="padding: 16px 8px; text-align: center"><div style="font-size: 12px; font-weight: 600; letter-spacing: 0.04em; color: #5A5F6B">BACKUPS</div><div style="font-size: 24px; font-weight: 700; margin-top: 2px">2 set</div></div>
-    </div>
-  </div>
-
-  <div style="position: relative; margin-top: auto; text-align: center; font-size: 13px; font-weight: 600; color: #2A2E38">Chapter 3 opens in week 2</div>
 </div></template>
 <template id="t-Change"><div style="width: 390px; height: 844px; box-sizing: border-box; background: #F3F2EE; font-family: 'Instrument Sans', sans-serif; color: #191C24; padding: 56px 20px 28px; display: flex; flex-direction: column; gap: 12px">
   <span style="align-self: flex-start; background: #C8E2EE; border-radius: 999px; padding: 5px 12px; font-size: 12px; font-weight: 700; letter-spacing: 0.04em">DAY 4 · QUICK PLAN CHECK</span>
@@ -1203,7 +1184,7 @@ class Component extends DCLogic {
       { n: '2', when: 'FIVE MINUTES A DAY', title: 'Run the weeks', badge: badge('#C8E2EE'), items: ['A new scenario each day, built from your plans', 'Play it from your side, then see the others', 'Gaps become scenarios you play together', 'A family streak to keep you going'] },
       { n: '3', when: 'BY YOUR DUE DATE', title: 'Walk in ready', badge: badge('#E3EDE6'), items: ['The hard conversations, already had calmly', 'Everyone knows what the others are hoping for, and why', 'Room to adapt, because feelings change after birth', 'A shared plan with backups, for when you need it'] }
     ];
-    const caps = ['Meet Emily, a solo mom due in April, and her people', 'Draft day: Jess drafts Emily\'s village', 'What Mary sees: big text, no app, no password', 'Who sees what: what stays private, and what you share',  'Your family\'s world, built from your answers', 'Families like yours: what Dry Run learns over time', 'Home: games made for your family', 'A scenario, played from your side', 'Dry Run finds a gap', 'Talking through a gap, gently', 'Night Shift: cover the night together', 'Curveball: Jess\'s car breaks down', 'Swap seats: Grandma plays a night as the new parent', 'Future you might disagree: planning for changing your mind', 'The plan that survived: who\'s around, and the backups', 'Chapter 2, wrapped: share it with the group chat', 'Day 4: switching to the backup, no reasons needed', 'Pause: when things don\'t go to plan'];
+    const caps = ['Meet Emily, a solo mom due in April, and her people', 'Draft day: Jess drafts Emily\'s village', 'What Mary sees: big text, no app, no password', 'Who sees what: what stays private, and what you share',  'Your family\'s world, built from your answers', 'Families like yours: what Dry Run learns over time', 'Home: games made for your family', 'A scenario, played from your side', 'Dry Run finds a gap', 'Talking through a gap, gently', 'Nobody told me: a 20-second learning moment after every game', 'Night Shift: cover the night together', 'Curveball: Jess\'s car breaks down', 'Swap seats: Grandma plays a night as the new parent', 'Future you might disagree: planning for changing your mind', 'The plan that survived: who\'s around, and the backups', 'Day 4: switching to the backup, no reasons needed', 'Pause: when things don\'t go to plan'];
     const n = caps.length, cur = this.state.slide;
     const rt = [['Leave matched the policy', 4.2], ['Partners took their full leave', 3.1], ['The return-to-work plan held', 3.6], ['Manager support', 4.0]];
     return {
@@ -1445,6 +1426,13 @@ class Component extends DCLogic {
 }
 return Component;
 })();
+DC.cs["NobodyToldMe"] = [];
+DC.cls["NobodyToldMe"] = (function(){
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+return Component;
+})();
 DC.cs["NightShift"] = ["pulse", "tw", "up"];
 DC.cls["NightShift"] = (function(){
 class Component extends DCLogic {
@@ -1517,21 +1505,6 @@ class Component extends DCLogic {
         { k: 'WORK', v: 'Back at week 7, on shorter shifts for a month if HR agrees.', b: '[X] extra days of unpaid leave.', dot: dot('#C9C1FF') }
       ]
     };
-  }
-}
-return Component;
-})();
-DC.cs["LevelUp"] = ["cf"];
-DC.cls["LevelUp"] = (function(){
-class Component extends DCLogic {
-  renderVals() {
-    const cols = ['#8C80E0', '#F09A8A', '#5FA07A', '#F2B84B', '#6C8FD6'];
-    const bit = (x, y, w, h, i, r) => 'position:absolute;left:' + x + 'px;top:' + y + 'px;width:' + w + 'px;height:' + h + 'px;border-radius:1px;background:' + cols[i % 5] + ';transform:rotate(' + r + 'deg);animation-delay:-' + (i * 0.23).toFixed(2) + 's';
-    const outer = [], inner = [];
-    const ox = [4, 368, 10, 372, 2, 366, 8, 374, 5, 369, 12, 362, 3, 371];
-    for (let i = 0; i < ox.length; i++) outer.push(bit(ox[i], 90 + i * 52, 4 + (i % 2) * 3, 9, i, (i * 37) % 90));
-    for (let i = 0; i < 18; i++) inner.push(bit(18 + i * 19 + ((i * 7) % 9), 4 + ((i * 11) % 22), 4 + (i % 3), 7, i + 2, (i * 53) % 120));
-    return { outer: outer, inner: inner };
   }
 }
 return Component;
