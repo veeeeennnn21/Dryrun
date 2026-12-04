@@ -240,7 +240,7 @@ button,input,select{font-family:inherit}
       <div style="background: #FFFFFF; border-radius: 24px; padding: 24px; box-shadow: 0 1px 2px rgba(25,28,36,0.04), 0 10px 30px rgba(25,28,36,0.07); display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-family: 'Playfair Display', serif; font-size: 22px; letter-spacing: -0.01em">Shift workers</h3><p style="margin: 0; font-size: 16px; line-height: 1.5; color: #3A3F4B">Scenarios built around your roster, not a nine to five. Early starts, night shifts and changing weeks all go into the scenarios.</p></div>
       <div style="background: #FFFFFF; border-radius: 24px; padding: 24px; box-shadow: 0 1px 2px rgba(25,28,36,0.04), 0 10px 30px rgba(25,28,36,0.07); display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-family: 'Playfair Display', serif; font-size: 22px; letter-spacing: -0.01em">Family far away</h3><p style="margin: 0; font-size: 16px; line-height: 1.5; color: #3A3F4B">People at the other end of a call still get a part: an 8pm call, a grocery order, a weekend visit.</p></div>
     </div>
-    <p style="margin: 20px 0 0; font-size: 18px; line-height: 1.5"><span style="font-weight: 600">And it shouldn't be one more job for the person having the baby.</span> <span style="color: #3A3F4B">Anyone can set it up, and Dry Run does the chasing. Free for families, and it works in the browser on any phone.</span></p>
+    <p style="margin: 20px 0 0; font-size: 18px; line-height: 1.5"><span style="font-weight: 600">And it shouldn't be one more job for the person having the baby.</span> <span style="color: #3A3F4B">Anyone can set it up, and Dry Run does the chasing. Free for families, on iPhone and Android.</span></p>
   </section>
 
   <section style="max-width: 1120px; margin: 0 auto; padding: 0 24px 88px">
@@ -359,7 +359,7 @@ button,input,select{font-family:inherit}
       <div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 12px">
         <div style="background: #F3F2EE; border-radius: 20px; padding: 18px 20px"><div style="font-size: 16px; font-weight: 700">Their own episodes</div><div style="font-size: 14px; line-height: 1.5; color: #3A3F4B; margin-top: 4px">The same week, from where they'll be standing: the spare room, the drive over, the phone call.</div></div>
         <div style="background: #F3F2EE; border-radius: 20px; padding: 18px 20px"><div style="font-size: 16px; font-weight: 700">Swap seats</div><div style="font-size: 14px; line-height: 1.5; color: #3A3F4B; margin-top: 4px">It's been a while, and memory is kind. Grandparents play a night from the new parent's seat, then see what their child said would help most.</div></div>
-        <div style="background: #F3F2EE; border-radius: 20px; padding: 18px 20px"><div style="font-size: 16px; font-weight: 700">Join from a link</div><div style="font-size: 14px; line-height: 1.5; color: #3A3F4B; margin-top: 4px">No app store and no passwords. Big text, plain words, and nothing to set up.</div></div>
+        <div style="background: #F3F2EE; border-radius: 20px; padding: 18px 20px"><div style="font-size: 16px; font-weight: 700">Join in one tap</div><div style="font-size: 14px; line-height: 1.5; color: #3A3F4B; margin-top: 4px">One tap opens the free app, on any phone. No passwords, big text, plain words.</div></div>
         <div style="background: #F3F2EE; border-radius: 20px; padding: 18px 20px"><div style="font-size: 16px; font-weight: 700">Help that's specific</div><div style="font-size: 14px; line-height: 1.5; color: #3A3F4B; margin-top: 4px">"Thursday dinners and Saturday mornings" beats "call us anytime", for everyone.</div></div>
       </div>
     </div>
@@ -1171,7 +1171,7 @@ class Component extends DCLogic {
     const qs = [
       ['What is Dry Run?', 'A five-minute daily game for families expecting a baby. It plays through the big changes of the first year using your real situation, finds the gaps between what each of you expects, and helps you talk through the hard parts together, so you all go in more confident and ready to adapt.'],
       ['Who sets it up?', 'Anyone. A partner, a sister or a friend can organize it, so it isn\'t one more job for the person having the baby. They answer six questions, Dry Run sends the invites and nudges, and they can see and change everything.'],
-      ['Who can play?', 'Solo parents, couples, grandparents, friends, neighbors: anyone in your village. Everyone plays on their own phone, and grandparents can join from a link with no app to download.'],
+      ['Who can play?', 'Solo parents, couples, grandparents, friends, neighbors: anyone in your village. Everyone plays on their own phone, and grandparents join with one tap from an invite: it opens the free app, or the app store first and then straight into the family.'],
       ['Does it give medical or baby-care advice?', 'No. Dry Run is about people, expectations and conversations. If a scenario touches on your health or your baby\'s, it points you to your OB, midwife or pediatrician.'],
       ['I\'m doing this solo. Does it still work?', 'Yes, it\'s built for it. Your people can be a sister, a neighbor, a friend or a community group, near or far. Dry Run turns their offers to help into set times before the baby arrives.'],
       ['What if I feel completely differently once the baby\'s here?', 'That\'s normal, and Dry Run expects it. Everything you settle on has a backup, the game rehearses changing your mind, and everyone agrees in pregnancy that anything can change, with no reasons needed. After the birth, quick check-ins on day 4, week 2 and week 6 let you switch to a backup in one tap. If you\'re feeling low, anxious or not like yourself, tell your midwife or doctor sooner rather than later. Don\'t wait for a check-in.'],
@@ -1189,7 +1189,7 @@ class Component extends DCLogic {
       { n: '2', when: 'FIVE MINUTES A DAY', title: 'Run the weeks', badge: badge('#C8E2EE'), items: ['A new scenario each day, built from your answers', 'Play it from your side, then see the others', 'Gaps become scenarios you play together', 'A family streak to keep you going'] },
       { n: '3', when: 'BY YOUR DUE DATE', title: 'Walk in ready', badge: badge('#E3EDE6'), items: ['The hard conversations, already had calmly', 'Everyone knows what the others are hoping for, and why', 'Room to adapt, because feelings change after birth', 'Where you\'ve landed, with backups, for when you need it'] }
     ];
-    const caps = ['Meet Emily, a solo mom due in April, and her people', 'Draft day: Jess drafts Emily\'s village', 'What Mary sees: big text, no app, no password', 'Who sees what: what stays private, and what you share',  'Your family\'s world, built from your answers', 'Families like yours: what Dry Run learns over time', 'Home: games made for your family', 'A scenario, played from your side', 'Dry Run finds a gap', 'Talking through a gap, gently', 'Nobody told me: a 20-second learning moment after every game', 'Night Shift: cover the night together', 'Curveball: Jess\'s car breaks down', 'Swap seats: Grandma plays a night as the new parent', 'Future you might disagree: planning for changing your mind', 'Where we\'ve landed, for now: who\'s around, and the backups', 'Day 4: switching to the backup, no reasons needed', 'Pause: when things don\'t go to plan'];
+    const caps = ['Meet Emily, a solo mom due in April, and her people', 'Draft day: Jess drafts Emily\'s village', 'What Mary sees: big text, one-tap invite, no password', 'Who sees what: what stays private, and what you share',  'Your family\'s world, built from your answers', 'Families like yours: what Dry Run learns over time', 'Home: games made for your family', 'A scenario, played from your side', 'Dry Run finds a gap', 'Talking through a gap, gently', 'Nobody told me: a 20-second learning moment after every game', 'Night Shift: cover the night together', 'Curveball: Jess\'s car breaks down', 'Swap seats: Grandma plays a night as the new parent', 'Future you might disagree: planning for changing your mind', 'Where we\'ve landed, for now: who\'s around, and the backups', 'Day 4: switching to the backup, no reasons needed', 'Pause: when things don\'t go to plan'];
     const n = caps.length, cur = this.state.slide;
     return {
       caption: caps[cur],
@@ -1276,7 +1276,7 @@ DC.cs["Invite"] = [];
 DC.cls["Invite"] = (function(){
 class Component extends DCLogic {
   renderVals() {
-    return { points: ['A five-minute game, a few times a week', 'No app and no password. It works right here.', 'You choose how much you help. Nothing\'s expected without asking you first.'] };
+    return { points: ['A five-minute game, a few times a week', 'Free app, no password. This invite takes you straight in.', 'You choose how much you help. Nothing\'s expected without asking you first.'] };
   }
 }
 return Component;
